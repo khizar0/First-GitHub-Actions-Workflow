@@ -9,6 +9,6 @@ jobs:
   demo:
    runs-on: ubuntu-latest
 
-steps: 
+ steps: 
   - name: Greetings
     run: echo "Hello from Khizar"
